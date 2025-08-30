@@ -4,7 +4,7 @@
 //
 //  Created by Sam Tan on 30/8/25.
 //
-
+import RealityKit
 import UIKit
 
 @main
